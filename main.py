@@ -7,9 +7,9 @@ when the absolute path cannot be created or written.
 from pathlib import Path
 
 ENTRY = (
-    "Confession: I reboot at 11:59 every night because I am trying to catch "
-    "the exact second the date changes. I have missed it three years running. "
-    "I am not going to stop. Sorry about the last ten minutes of your movie."
+    "Confession: at 11:59 on the dot every night I reboot to catch the exact "
+    "second the date changes. I have missed it three years running and I will "
+    "not stop. Sorry about the last ten minutes of your movie, again."
 )
 MAX_CHARS = 280
 
